@@ -14,7 +14,6 @@
   ```
 - Replace `Program.cs`:
   ```C#
-  using System;
   using System.Threading.Tasks;
   using static Bullseye.Targets;
 
@@ -22,7 +21,7 @@
   {
       static async Task<int> Main(string[] args)
       {
-          Add("default", () => Console.Out.WriteLineAsync("Hello, world!"));
+          Add("default", () => System.Console.Out.WriteLineAsync("Hello, world!"));
           return await RunAsync(args);
       }
   }
