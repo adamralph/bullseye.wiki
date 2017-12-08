@@ -1,12 +1,12 @@
 - Install [.NET Core SDK 2.0.0](https://dot.net/core) or later.
 - In a console:
   ```PowerShell
-  mkdir Targets
-  cd .\Targets\
+  mkdir targets
+  cd targets
   dotnet new console
   dotnet add package Bullseye -v 1.0.0-alpha0002
   ```
-- Add to `Targets.csproj`:
+- Add to `targets.csproj`:
   ```xml
   <PropertyGroup>
     <LangVersion>latest</LangVersion>
