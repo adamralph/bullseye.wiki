@@ -19,10 +19,10 @@
 
   class Program
   {
-      static async Task<int> Main(string[] args)
+      static async Task Main(string[] args)
       {
-          Add("default", () => System.Console.Out.WriteLineAsync("Hello, world!"));
-          return await RunAsync(args);
+          Target("default", () => System.Console.Out.WriteLineAsync("Hello, world!"));
+          await RunTargetsAsync(args);
       }
   }
   ```
