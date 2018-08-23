@@ -1,18 +1,18 @@
-- Install [.NET Core SDK 2.0.0](https://dot.net/core) or later.
+- Install [.NET Core SDK 2.0.0](https://dot.net) or later.
 - In a console:
   ```PowerShell
   mkdir targets
   cd targets
   dotnet new console
-  dotnet add package Bullseye -v 1.0.0-alpha0002
+  dotnet add package Bullseye
   ```
-- Add to `targets.csproj`:
+- Using your favourite text editor or IDE, add this to `targets.csproj`:
   ```xml
   <PropertyGroup>
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
   ```
-- Replace `Program.cs`:
+- Replace the contents of `Program.cs` with:
   ```C#
   using System.Threading.Tasks;
   using static Bullseye.Targets;
@@ -22,15 +22,15 @@
       static async Task Main(string[] args)
       {
           Target("default", () => System.Console.Out.WriteLineAsync("Hello, world!"));
-          await RunTargetsAsync(args);
+          RunTargetsAsync(args);
       }
   }
   ```
-- In a console:
+- Back in your console:
   ```PowerShell
   dotnet run
   ```
-  <img src="https://raw.githubusercontent.com/adamralph/assets/master/bullseye-hello-world-output.png" width="384px" />
+  <img src="https://user-images.githubusercontent.com/677704/44547332-084cb300-a71b-11e8-974b-5f16975c3d75.png" width="384px" />
 - For help:
   ```PowerShell
   dotnet run -- --help
