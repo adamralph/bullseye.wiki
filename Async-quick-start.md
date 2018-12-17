@@ -30,7 +30,7 @@
   ```PowerShell
   dotnet run
   ```
-  <img src="https://user-images.githubusercontent.com/677704/44547332-084cb300-a71b-11e8-974b-5f16975c3d75.png" width="384px" />
+  <img src="https://user-images.githubusercontent.com/677704/50109696-d23abe00-0238-11e9-8b48-7f9d4a11bed8.png" width="340px" />
 - For help:
   ```PowerShell
   dotnet run -- --help
