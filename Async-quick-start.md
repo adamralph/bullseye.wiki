@@ -22,7 +22,7 @@
       static async Task Main(string[] args)
       {
           Target("default", async () => await System.Console.Out.WriteLineAsync("Hello, world!"));
-          await RunTargetsAsync(args);
+          await RunTargetsAndExitAsync(args);
       }
   }
   ```
